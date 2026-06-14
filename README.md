@@ -165,13 +165,9 @@ The LEDs and display should begin operating automatically.
 
 ### Circuit Schematic
 
-Add your schematic image here:
-
 ![alt text](assets/schematic-diagram.png)
 
 ### Hardware Implementation
-
-Add your hardware setup image here:
 
 ![alt text](assets/wiring-photo.jpg)
 
